@@ -1,0 +1,7 @@
+/* Royal Sandur Medtech — brand tokens (sampled from assets/logo.png) */
+:root {
+  --rs-orange: #F83E12;   /* logo mark — primary accent */
+  --rs-brown:  #491F0C;   /* wordmark — headings, body text */
+  --rs-white:  #FFFFFF;   /* background */
+  --rs-offwhite: #FCFCFC; /* logo background plate */
+}
