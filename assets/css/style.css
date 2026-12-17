@@ -165,7 +165,11 @@ h1, h2, h3, h4, p { margin: 0; }
 .hero__slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .9s ease, visibility .9s; }
 .hero__slide.is-active { opacity: 1; visibility: visible; }
 .hero__media { overflow: hidden; }
+<<<<<<< HEAD
 .hero__media img { width: 100%; aspect-ratio: 2172 / 660; object-fit: cover; object-position: 50% 0; transform: scale(1.03); transition: transform 7s ease-out; }
+=======
+.hero__media img { width: 100%; aspect-ratio: 2172 / 724; object-fit: cover; transform: scale(1.03); transition: transform 7s ease-out; }
+>>>>>>> d65782a0941ff7c0618ea346172464d97fdd54dd
 .hero__slide.is-active .hero__media img { transform: scale(1); }
 .hero__text { display: none; }
 .hero__slide { position: relative; }
