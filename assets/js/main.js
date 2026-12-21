@@ -284,7 +284,7 @@
     }
   }
 
-  /* ---------- Announcement popup (opens on every page load) ---------- */
+  /* ---------- Announcement popup (once per session; again on refresh) ---------- */
   var popup = $('#announcement');
   if (popup) {
     var lastFocus = null;
@@ -308,7 +308,17 @@
       if (e.key === 'Escape') closePopup();
       if (e.key === 'Tab') { e.preventDefault(); $('.popup__close', popup).focus(); }
     });
-    window.addEventListener('load', function () { setTimeout(openPopup, 700); });
+    /* Show once per browser session; a page refresh shows it again. */
+    var seen = false, isReload = false;
+    try { seen = sessionStorage.getItem('rsm_popup_seen') === '1'; } catch (e) {}
+    try {
+      var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+      isReload = nav ? nav.type === 'reload' : (performance.navigation && performance.navigation.type === 1);
+    } catch (e) {}
+    if (!seen || isReload) {
+      try { sessionStorage.setItem('rsm_popup_seen', '1'); } catch (e) {}
+      window.addEventListener('load', function () { setTimeout(openPopup, 700); });
+    }
   }
 
   /* ---------- Reveal on scroll ---------- */
