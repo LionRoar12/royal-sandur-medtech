@@ -458,6 +458,7 @@ a.cinfo__value:hover { color: var(--orange); }
 .pd__cat::before { content: ""; width: 28px; height: 2px; background: var(--orange); }
 .pd__cat:hover { color: var(--orange-dark); }
 .pd__title { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.15; font-weight: 700; letter-spacing: -.015em; margin-top: 12px; }
+.pd__soon { margin-top: 8px; font-size: 15px; font-style: italic; font-weight: 500; color: var(--orange); }
 .pd__tag { display: inline-block; margin-top: 12px; padding: 5px 12px; font-size: 12.5px; font-weight: 600; letter-spacing: .04em; color: var(--brown); background: var(--cream-deep); border-radius: 999px; }
 .pd__block { margin-top: 30px; padding-top: 26px; border-top: 1px solid var(--line); }
 .pd__h { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--brown); }
