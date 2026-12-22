@@ -449,7 +449,8 @@
       }
       /* No backend connected: hand the enquiry to the visitor's email app */
       var body = 'Name: ' + data.name + '\nEmail: ' + data.email + '\nCompany: ' + (data.company || '-') + '\nPhone: ' + data.phone + '\n\nEnquiry:\n' + data.message;
-      var href = 'mailto:' + form.dataset.to + '?subject=' + encodeURIComponent('Website enquiry from ' + data.name) + '&body=' + encodeURIComponent(body);
+      var subject = 'Website enquiry from ' + (data.company ? data.company + ' - ' : '') + data.name;
+      var href = 'mailto:' + form.dataset.to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       showStatus('', 'Your email app should now open with your enquiry filled in. <strong>Please press Send there to complete it.</strong> If nothing opens, email us at <a href="' + href + '">' + form.dataset.to + '</a>.');
       window.location.href = href;
       setTimeout(function () { busy = false; submitBtn.disabled = false; }, 4000);
