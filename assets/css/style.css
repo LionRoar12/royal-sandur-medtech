@@ -542,6 +542,7 @@ a.pd__range-icon:hover { color: var(--orange-dark); transform: translateY(-2px);
 .vision__media { position: relative; margin: 0 0 0 0; }
 .vision__media::before { content: ""; position: absolute; left: -16px; bottom: -16px; width: 46%; height: 42%; border-left: 3px solid var(--orange); border-bottom: 3px solid var(--orange); border-bottom-left-radius: var(--radius); }
 .vision__media img { position: relative; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 50%; border-radius: var(--radius); box-shadow: 0 24px 48px rgba(73,31,12,.14); }
+.vision__statement { margin: 26px 0 0; padding-left: 26px; border-left: 3px solid var(--orange); font-size: clamp(19px, 1.7vw, 24px); line-height: 1.55; font-weight: 600; color: var(--brown); max-width: 36ch; text-wrap: pretty; }
 .vision__list { margin: 26px 0 0; padding: 0; list-style: none; border-top: 1px solid #E6D3C5; }
 .vision__item { display: grid; grid-template-columns: 54px 56px minmax(0, 1fr); gap: 0 20px; align-items: start; padding: 26px 0; border-bottom: 1px solid #E6D3C5; }
 .vision__num { font-size: 15px; font-weight: 700; letter-spacing: .08em; color: var(--orange); padding-top: 14px; }
